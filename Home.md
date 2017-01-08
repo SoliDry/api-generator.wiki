@@ -19,3 +19,19 @@ PATH - update Article
 DELETE - delete an Article entity
 
 ![DELETE_article](https://github.com/RJAPI/raml-json-api/blob/master/tests/images/Screenshot%20from%202016-12-25%2023-08-27.png)
+
+GET - get entity relations
+
+![GET_relations](https://github.com/RJAPI/raml-json-api/blob/master/tests/images/Screenshot%20from%202017-01-06%2017-32-51.png)
+
+POST - create relations
+
+![POST_relation](https://github.com/RJAPI/raml-json-api/blob/master/tests/images/Screenshot%20from%202017-01-06%2017-31-31.png)
+
+PATCH - update relations
+
+![PATCH_relations](https://github.com/RJAPI/raml-json-api/blob/master/tests/images/Screenshot%20from%202017-01-06%2018-46-42.png)
+
+DELETE - delete relations
+
+![DELETE_relation](https://github.com/RJAPI/raml-json-api/blob/master/tests/images/Screenshot%20from%202017-01-06%2017-32-30.png)
