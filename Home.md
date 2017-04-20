@@ -35,3 +35,11 @@ PATCH - update relations
 DELETE - delete relations
 
 ![DELETE_relation](https://github.com/RJAPI/raml-json-api/blob/master/tests/images/Screenshot%20from%202017-01-06%2017-32-30.png)
+
+GET - get tree entity with meta-data filled in
+
+![GET_tree](https://raw.githubusercontent.com/RJAPI/raml-json-api/master/tests/images/Screenshot%20from%202017-04-18%2023-17-43.png)
+
+GET - get sub-tree entity for top most ancestor with meta-data filled in
+
+![GET_sub_tree](https://raw.githubusercontent.com/RJAPI/raml-json-api/master/tests/images/Screenshot%20from%202017-04-20%2019-33-26.png)
